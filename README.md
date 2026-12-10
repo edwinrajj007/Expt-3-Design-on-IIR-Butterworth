@@ -3,7 +3,7 @@
 
 # AIM: 
 
-# To perform design of Butterworth Filter Using Impulse Invariant and Bilinear Transformation Techniques using SCILAB.
+To perform design of Butterworth Filter Using Impulse Invariant and Bilinear Transformation Techniques using SCILAB.
 
 # APPARATUS REQUIRED: 
 PC installed with SCILAB. 
